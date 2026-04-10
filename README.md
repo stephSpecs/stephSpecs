@@ -1,13 +1,16 @@
 ## Hi, I'm Stephanie
 
 💻 Computer Science student</br>
-🧠 Clubs:</br>
-    ● GHC</br>
-    ● WiCS</br>
-    ● INIT</br>
-📚 Certifications:</br>
-    ● App Development with Swift - Associate</br>
-    ● Microsoft Office Specialist</br>
+
+ 🧠 Clubs:</br>
+         ● GHC</br>
+         ● WiCS</br>
+         ● INIT</br>
+         ● Break Through Tech</br>
+         
+ 📚 Certifications:</br>
+        ● App Development with Swift - Associate</br>
+         ● Microsoft Office Specialist</br>
     
 #### Reach out to me!</br>
 ● scriptedsteph@gmail.com
